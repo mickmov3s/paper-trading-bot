@@ -9,6 +9,8 @@ Permanent record. Do not delete. Update in the same commit as any change.
 - Journal with 30-trade proof gate + expectancy tracking. Prompt pack + Robinhood checklist in app.
 - Model backtest ~1 year: negative expectancy, displayed honestly.
 - Credits are model estimates off real underlying prices, not Robinhood quotes.
+- Daily weekday report ~9:35am America/Denver set 2026-12-28 at Mike's request: run bot, report, learn from wins/losses, one tweak max, no overfitting.
+- PERFECTING-PROMPTS.md (12 prompts) and SERVER-PROMPTS.md (15 server prompts: real chain data, IV rank, scanner, risk engine, journal DB, backtester v2, alerts, security) added 2026-12-28.
 
 ## Hard rules
 - Paper only until 30+ trades show positive expectancy after costs. Live trading not approved by Mike.
